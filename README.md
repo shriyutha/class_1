@@ -2,7 +2,7 @@
 
 ### Tools: PostgreSQL
 
-1. Installed PostgreSQL.
+1.Installed PostgreSQL.
 
 2.Created a new database named intern_training_db 
 
